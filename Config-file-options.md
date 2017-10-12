@@ -47,7 +47,7 @@ Possible value: **YES**, **NO**
 Default value: **NO**
 
 ### DISABLE_CLEAR
-Determines if the script should clear the screen at some point.
+Determines if the script should clear the screen at some point.  
 Possible value: **YES**, **NO**  
 Default value: **NO**
 
