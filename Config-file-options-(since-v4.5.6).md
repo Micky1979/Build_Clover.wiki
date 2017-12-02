@@ -55,21 +55,21 @@ Default value: **NO**
 These settings contain the remote path to the script (for script updates) and the addresses of the Clover and EDK2 repos.
 
 ### INTERACTIVE
-Sets the script mode: interactive (through the menu) or non-interactive (an equivalent of the **build existing revision for release (no update, standard build)** option. 
+Sets the script mode: interactive (through the menu) or non-interactive (an equivalent of the **build existing revision for release (no update, standard build)** option.  
 Possible value: **YES**, **NO**  
-Default value: **YES**
+Default value: **YES**  
 
 ### ForceEDK2Update
-Sets whether the EDK2 source should be force-updated or not **(only for non-interactive mode, in interactive that setting is being overridden by the script)** 
+Sets whether the EDK2 source should be force-updated or not **(only for non-interactive mode, in interactive that setting is being overridden by the script)**  
 Possible value: **0**, **1979**  
 Default value: **0** 
 
 ### ARCH=X64
-Sets the Clover architecture to be built. **(only for non-interactive mode, in interactive that setting is being overridden by the script)** 
-Possible value: **X64**, **IA32**, **IA32_X64** 
-Default value: **X64** 
+Sets the Clover architecture to be built. **(only for non-interactive mode, in interactive that setting is being overridden by the script)**  
+Possible value: **X64**, **IA32**, **IA32_X64**  
+Default value: **X64**  
 
 ### FORCEREBUILD=-fr
-Sets whether the Clover should be rebuilt (fresh compilation) or not. **(only for non-interactive mode, in interactive that setting is being overridden by the script)** 
+Sets whether the Clover should be rebuilt (fresh compilation) or not. **(only for non-interactive mode, in interactive that setting is being overridden by the script)**  
 Possible value: empty, **-fr**  
-Default value: **-fr** 
+Default value: **-fr**  
